@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* font-family: "Inter", sans-serif; */
+
+body {
+    height: 140vh;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.parent {
+    width: 1200px;
+    display: grid;
+    grid-template-columns:repeat(3,360px) ;
+    grid-template-rows:100px 550px 150px ;
+    gap:30px;
+    grid-template-areas: 
+    "head head head"
+    "cover cover text"
+    "card1 card2 card3";
+}
+
+.head {
+    grid-area: head;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navs {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+}
+
+.navs a {
+    text-decoration: none;
+    color:hsl(236, 13%, 42%) ;
+    transition: 0.5s;
+}
+
+.navs a:hover {
+    color: hsl(5, 85%, 63%);
+}
+
+#img1 {
+    width: 80px;
+}
+/* HEADER---------------------------------------------------------------------------------------- */
+
+.cover {
+    grid-area: cover;
+    display: grid;
+    grid-template-rows: 300px 250px;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-areas: 
+    "cover cover"
+    "text1 text2";
+}
+
+.coverimg {
+    background-image: url("assets/images/image-web-3-desktop.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    grid-area: cover;
+}
+
+#img2 {
+    width: 790px;
+}
+
+.tit {
+    grid-area: text1;
+    width: 300px;
+    padding-top: 30px;
+    font-weight: 520;
+    font-size: 50px;
+}
+
+#str1 {
+    font-size: 50px;
+    font-family: "Inter", sans-serif;
+}
+
+.shortte {
+    padding-top: 30px;
+    grid-area: text2;
+}
+
+#str2 {
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    line-height: 25px;
+    color: hsl(236, 13%, 42%);
+}
+
+#but1 {
+    display: block;
+    width: 180px;
+    height: 55px;
+    margin-top: 30px;
+    background-color:hsl(5, 85%, 63%) ;
+    border: none;
+    text-transform: uppercase;
+    color: black;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 5px;
+    font-family: "Inter", sans-serif;
+    transition: 0.5s;
+}
+
+#but1:hover {
+    background-color: hsl(240, 100%, 5%);
+    color: hsl(36, 100%, 99%);
+}
+/* COVER--------------------------------------------------------------------- */
+
+.text {
+    grid-area: text;
+    background-color:hsl(240, 100%, 5%) ;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+#header {
+    font-size: 40px;
+    font-family: "Inter", sans-serif;
+    color:hsl(35, 77%, 62%) ;
+    margin-bottom: 30px;
+}
+
+.ch {
+    width: 100%;
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Inter", sans-serif;
+    gap:10px
+}
+
+.str {
+    color:hsl(36, 100%, 99%) ;
+    font-size: 23px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.5s;
+}
+
+.str:hover {
+    color:hsl(5, 85%, 63%) ;
+}
+
+.plot {
+    color: hsl(233, 8%, 79%);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+}
+
+
+.bor {
+    border-bottom: solid 1px hsla(233, 8%, 79%, 0.425);
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* TEXT PART------------------------------------------------------------------- */
+
+.card1 {
+    grid-area: card1;
+}
+
+.card2 {
+    grid-area: card2;
+}
+
+.card3 {
+    grid-area: card3;
+}
+
+.card {
+    display: flex;
+    gap:20px
+}
+
+.coimg {
+    width: 120px;
+    height: 100%;
+}
+
+.coimg1 {
+    background-image: url(./assets/images/image-retro-pcs.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.coimg2 {
+    background-image: url(./assets/images/image-top-laptops.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.coimg3 {
+    background-image: url(./assets/images/image-gaming-growth.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.tpart {
+    width: 270px;
+    display: flex;
+    font-family: "Inter", sans-serif;
+    flex-direction: column;
+    gap:20px;
+}
+
+.num {
+    font-weight: 600;
+    font-size: 30px;
+    color: hsl(5, 85%, 63%);
+}
+
+.name {
+    font-size: 20px;
+    font-weight: 800;
+    text-decoration: none;
+    color: black;
+    transition: 0.5s;
+}
+
+.name:hover {
+    color: hsl(5, 85%, 63%);
+}
+
+.aim {
+    font-weight: 400;
+    font-size: 16px;
+    color: hsl(236, 13%, 42%);
+}

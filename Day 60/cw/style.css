@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+/* font-family: "Young Serif" */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+/* font-family: "Outfit" */
+
+body {
+    /* height: 170vh; */
+    display: flex;
+    justify-content: center;
+    background-color: hsl(30, 54%, 90%);
+}
+
+.parent {
+    margin-top: 100px;
+    width: 550px;
+    background-color:white ;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap:70px;
+    align-items: center;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.pt1 {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    gap:40px
+}
+
+#img1 {
+    width: 550px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+#str1 {
+    font-weight: 400;
+    color:hsl(24, 5%, 18%) ;
+    font-family:"Young Serif" ;
+    font-size: 32px;
+}
+
+#str2 {
+    font-size: 14px;
+    font-weight: 400;
+    color: hsl(30, 10%, 34%);
+    font-family: "Outfit";
+}
+
+/* ------------------------------------------------------- */
+
+.pt2 {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+}
+
+#str3 {
+    font-weight: 500;
+    font-family: "Outfit";
+    font-size: 22px;
+    color: hsl(332, 51%, 32%);
+}
+
+.spn {
+    font-weight: 600;
+    color: hsl(30, 10%, 34%);
+    font-family: "Outfit";
+}
+
+.ul1 {
+    font-family: "Outfit";
+    color: hsl(30, 10%, 34%);
+    font-weight: 400;
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+
+.ul1::marker {
+    font-size: 15px;
+    color:hsl(24, 5%, 18%) ;
+}
+/* ----------------------------------------------- */
+
+.pt3 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#str4 {
+    font-weight: 450;
+    font-size: 28px;
+    font-family: "Young Serif";
+    color:hsl(14, 45%, 36%) ;
+}
+
+.ul2 {
+    font-family: "Outfit";
+    color: hsl(30, 10%, 34%);
+    padding-left: 20px;
+    margin-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.ul2::marker {
+    color:hsl(14, 45%, 36%) ;
+    font-size: 15px;
+}
+
+.bor {
+    width: 100%;
+    height: 0.2px;
+    background-color: hsla(32, 10%, 34%, 0.263);
+}
+/* ------------------------------------------- */
+
+.pt4 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#str5 {
+    color: hsl(14, 45%, 36%);
+    font-weight: 450;
+    font-size: 28px;
+    font-family: "Young Serif";
+}
+
+ol li {
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 10px;
+    font-family: "Outfit";
+    font-weight: 400;
+    padding-left: 10px;
+    font-size: 14px;
+}
+
+ol li::marker {
+    color: hsl(14, 45%, 36%);
+}
+
+.spn2 {
+    font-weight: 500;
+    color:hsl(30, 10%, 34%);
+}
+
+/* ------------------------------------------------------- */
+
+.pt5 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#str6 {
+    font-weight: 450;
+    font-size: 28px;
+    font-family: "Young Serif";
+    color: hsl(14, 45%, 36%);
+}
+
+#str7 {
+    font-weight: 400;
+    font-size: 14px;
+    font-family: "Outfit";
+    color:hsl(30, 10%, 34%) ;
+    margin-top: 20px;
+}
+
+.list {
+    align-self: center;
+    margin-top: 30px;
+}
+
+.li {
+    width: 530px;
+    display: flex;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.pr1 {
+    font-weight: 400;
+    font-family: "Outfit";
+    color:hsl(30, 10%, 34%) ;
+}
+
+.pr2 {
+    font-weight: 700;
+    font-family: "Outfit";
+    color:hsl(14, 45%, 36%) ;
+}
+
+.p {
+    margin-right: 200px;
+}
+
+.p2 {
+    margin-right: 230px;
+}
+
+.p3 {
+    margin-right: 220px;
+}
+
+.p4 {
+    margin-right: 247px;
+}

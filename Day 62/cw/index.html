@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Gamer sign-up form</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="parent">
+    <div class="child1">
+      <img id="img1" src="./assets/images/logo.svg">
+      <strong id="str1"><span id="spn1">//</span> Join the nexus</strong>
+      <strong id="str2">Initialize your NEONCORE identity</strong>
+      <div id="bor1"></div>
+      <div class="textspace"><strong class="textp">Operator ID</strong> <strong class="textp">0/5 ready</strong></div>
+      <strong id="str3">Unassigned</strong>
+      <div class="endbar">
+        <div class="bar1"><strong class="bar">Callsign</strong><div class="bord bo1"></div><strong class="bar">Pending</strong></div>
+        <div class="bar1"><strong class="bar">Email</strong><div class="bord bo2"></div><strong class="bar">Pending</strong></div>
+        <div class="bar1"> <strong class="bar">Password</strong> <div class="bord bo3"></div> <strong class="bar">Pending</strong></div>
+        <div class="bar1"><strong class="bar">Confirm</strong> <div class="bord bo4"></div> <strong class="bar">Pending</strong></div>
+        <div class="bar1"><strong class="bar">Terms</strong> <div class="bord bo5"></div> <strong class="bar">Required</strong></div>
+      </div>
+    </div>
+    <!-- CHILD 1 ----------------------------------------------------------------------------------------  -->
+    <div class="child2bg"></div>
+      <div class="child2">
+        <div id="box1"></div>
+        <div id="box2"></div>
+        <div class="startext"><strong id="str5">New Operator</strong> <strong id="str6">All Fields Required</strong></div>
+        <div id="bor2"></div>
+        <strong class="pp"><span>></span>classign</strong>
+        <form>
+          <input class="fr" type="text" placeholder="e.g Vortex_07">
+        </form>
+        <strong class="strr">3-20 charachters: letters, numbers, _ or -</strong>
+
+        <strong class="pp"><span>></span>email</strong>
+        <form>
+          <input class="fr" type="email" placeholder="you@example.com">
+        </form>
+
+        <strong class="pp"><span>></span>password</strong>
+        <div class="form1">
+          <input class="fr" type="password">
+          <img src="./assets/images/icon-eye.svg" class="img2">
+        </div>
+        
+        <div class="main"><div class="childd"></div> <div class="childd"></div> <div class="childd"></div> <div class="childd"></div></div>
+        <strong class="strr">At least 8 characters</strong>
+
+        <strong class="pp"><span>></span>Confirm Password</strong>
+        <div class="form1">
+          <input class="fr" type="password">
+          <img src="./assets/images/icon-eye.svg" class="img2">
+        </div>
+
+        <div class="form1 che">
+          <input id="check" type="checkbox">
+          <label for="check" class="check2">I accept the <span class="spn2">Terms</span> and <span class="spn2">Privacy Policy</span></label>
+        </div>
+
+        <div class="button1">Initialize Account</div>
+        
+        <strong class="check2 ch2">Already an operator? <span class="spn2">Log in</span></strong>
+      </div>
+  </div>
+
+  </div>
+  <!-- Brand column starts -->
+
+  <!-- NEONCORE logo -->
+
+  <!-- // Join the nexus
+  Initialize your NEONCORE identity -->
+
+  <!-- Operator ID readout (on tablet and mobile it becomes a one-line strip: Operator ID + callsign) -->
+  <!-- Operator ID -->
+  <!-- Dynamic: ready count, then "Provisioned" after success -->
+  <!-- [0]/5 ready -->
+  <!-- Dynamic: "Unassigned" until the callsign is valid, then the callsign -->
+  <!-- Unassigned
+
+  Callsign
+  Email
+  Password
+  Confirm
+  Terms -->
+
+  <!-- Dynamic: row statuses -->
+  <!-- Pending
+  Required
+  OK
+  Locked -->
+
+  <!-- Dynamic: fault codes shown on a row when its field has an error -->
+  <!-- Missing
+  Too short
+  Too long
+  Bad character
+  Malformed
+  Mismatch -->
+
+  <!-- Brand column ends -->
+
+  <!-- Sign-up form starts -->
+<!-- 
+  New operator
+  All fields required -->
+  <!-- Mobile -->
+  <!-- All required
+
+  > Callsign
+  e.g. Vortex_07
+  3–20 characters: letters, numbers, _ or -
+  Enter a callsign
+  Use at least 3 characters
+  Use 20 characters or fewer
+  Use letters, numbers, _ or - only
+
+  > Email
+  you@example.com
+  Enter your email
+  Enter a valid email, like you@example.com
+
+  > Password -->
+  <!-- Show / hide password button -->
+  <!-- At least 8 characters -->
+  <!-- Dynamic: password strength -->
+  <!-- Weak
+  Fair
+  Good
+  Strong
+  Enter a password
+  Use at least 8 characters -->
+
+  <!-- > Confirm password -->
+  <!-- Show / hide password button -->
+  <!-- Confirm your password
+  Passwords don't match
+
+  I accept the Terms and Privacy Policy.
+  Accept the terms to continue -->
+
+  <!-- Initialize account -->
+  <!-- Loading -->
+  <!-- Transmitting_ -->
+
+  <!-- Already an operator? Log in -->
+
+  <!-- Sign-up form ends -->
+
+  <!-- Success view starts -->
+
+  <!-- // Handshake complete
+  Operator [callsign] provisioned. Your account is ready.
+  Continue to log in -->
+
+  <!-- Success view ends -->
+</body>
+</html>

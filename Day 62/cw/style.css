@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+/* font-family: "Orbitron" */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+/* font-family: "JetBrains Mono" */
+
+body {
+    height: 120vh;
+    background-color:hsl(214 37% 4%) ;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.parent {
+    margin-top: 200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap:50px;
+    position: relative;
+    padding-left: 200px;
+}
+
+.child1 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap:10px
+}
+
+#img1 {
+    width: 230px;
+}
+
+#str1 {
+    margin-top: 70px;
+    font-family: "Orbitron";
+    font-size: 80px;
+    width: 600px;
+    color:hsl(204 60% 97%) ;
+    text-transform: uppercase;
+}
+
+#spn1 {
+    color:hsl(77 90% 59%) ;
+}
+
+#str2 {
+    font-family:"JetBrains Mono" ;
+    text-transform: uppercase;
+    color:hsl(211 13% 55%);
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#bor1 {
+    height: 1px;
+    width: 630px;
+    background-color:hsla(210, 13%, 55%, 0.496) ;
+    margin-top: 80px;
+}
+
+.textspace{
+    width: 630px;
+    display: flex;
+    align-items: center;
+    gap:380px
+}
+
+.textp{
+    display: inline;
+    color: hsl(211 13% 55%);
+    font-family:"JetBrains Mono"  ;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 400;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+#str3 {
+    font-size: 25px;
+    color:hsl(211 18% 68%) ;
+    font-family: "Orbitron";
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.endbar {
+    width: 630px;
+    display: flex;
+    flex-direction: column;
+    gap:10px
+}
+
+.bar1 {
+    display: flex;
+    align-items: center;
+    gap:10px
+}
+
+.bar {
+    font-family: "JetBrains Mono";
+    text-transform: uppercase;
+    color: hsl(211 13% 55%);
+    letter-spacing: 2px;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.bord {
+    height: 1px;
+    border-top: dotted 1px hsl(211 13% 55%);
+}
+
+.bo1 {
+    width: 440px;
+}
+
+.bo2 {
+    width: 475px;
+}
+
+.bo3 {
+    width: 440px;
+}
+
+.bo4 {
+    width: 450px;
+}
+
+.bo5 {
+    width: 450px;
+}
+
+/* CHILD 1 ---------------------------------------------------------------------------------------- */
+
+.child2bg {
+    height:1200px;
+    width: 600px;
+    background-image: url("assets/images/pattern-backdrop.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left;
+    position: absolute;
+    right: 10px;
+
+}
+
+.child2 {
+    width: 410px;
+    height: 60%;
+    background-color: hsl(210 39% 7%);
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+    padding:30px;
+    position: relative;
+    border: solid 2px hsl(211 30% 13%);
+}
+
+#box1 {
+    height: 30px;
+    width: 30px;
+    border-top: solid 2px hsl(77 90% 59%);
+    border-left: solid 2px hsl(77 90% 59%);
+    position: absolute;
+    top:0;
+    left:0
+}
+
+#box2{
+    height: 30px;
+    width: 30px;
+    border-bottom: solid 2px hsl(77 90% 59%);
+    border-right: solid 2px hsl(77 90% 59%);
+    position: absolute;
+    bottom:0;
+    right:0
+}
+
+.startext {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#str5 {
+    font-family: "JetBrains Mono";
+    font-weight: 400;
+    color:hsl(208 49% 92%);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#str6 {
+    font-family: "JetBrains Mono";
+    font-weight: 400;
+    color: hsl(211 13% 55%);
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+#bor2 {
+    width: 100%;
+    height: 1px;
+    background-color: hsla(210, 13%, 55%, 0.477);
+    margin-top: 15px;
+}
+
+.pp span {
+    color: hsl(77 90% 59%);
+    font-weight: 450;
+    margin-right: 10px;
+}
+
+.pp {
+    font-family: "JetBrains Mono";
+    font-size: 14px;
+    text-transform: uppercase;
+    color:hsl(211 13% 55%);
+    font-weight: 450;
+    margin:20px 0 5px 0
+}
+
+.fr {
+    width: 90%;
+    height: 40px;
+    background-color:hsl(214 37% 4%) ;
+    border: solid 1px hsl(210 18% 42%);
+    font-family:"JetBrains Mono" ;
+    font-size: 16px;
+    padding-left: 20px;
+    color:hsl(210 18% 42%) ;
+}
+
+.form1 {
+    position: relative;
+    width:100% ;
+    display: flex;
+    align-items: center;
+    gap:5px
+}
+
+.img2 {
+    width: 20px;
+    position: absolute;
+    right: 30px;
+    top:30%;
+}
+
+.strr {
+    font-family: "JetBrains Mono";
+    font-size: 14px;
+    color:hsl(211 13% 55%) ;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.main{
+    width: 95%;
+    display: flex;
+    gap:5px;
+    margin-top: 2px;
+}
+
+.childd {
+    width: 300px;
+    height: 4px;
+    background-color:hsl(211, 13%, 35%) ;
+    border-radius: 1px;
+}
+
+.spn2{
+    color: hsl(77 90% 59%);
+    text-decoration: underline dotted hsl(77 90% 59%);
+    text-underline-offset: 5px;
+    transition: 0.5s;
+}
+
+.spn2:hover {
+    color: hsl(204 60% 97%);
+    text-decoration: underline dotted white;
+}
+
+.check2 {
+    font-family: "JetBrains Mono";
+    font-size: 14px;
+    color:hsl(211 13% 55%);
+    font-weight: 450;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    background-color:hsl(214 37% 4%) ;
+    border: solid 1px hsl(210 18% 42%);
+    position: relative;
+}
+
+input[type="checkbox"]:checked::after {
+    background-color:hsl(77 90% 59%) ;
+    content:"✓";
+    font-size: 20px;
+    color:hsl(214 37% 4%) ;
+    height: 25px;
+    width: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+}
+
+.che {
+    margin-top: 20px;
+    left: -4px;
+}
+
+.button1 {
+    width: 395px;
+    height: 50px;
+    background-color:hsl(77 90% 59%) ;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-family:"JetBrains Mono" ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    transition: 1s;
+}
+
+.button1:hover {
+    background-color:hsl(208 49% 92%) ;
+    box-shadow: 7px 7px 0px 0px hsl(211 13% 55%);
+}
+.ch2 {
+    align-self: center;
+    margin-top: 35px;
+}

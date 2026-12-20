@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* font-family: "Barlow Semi Condensed" */
+
+* {
+    z-index: 1;
+}
+
+body {
+    height: 120vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent {
+    width: 1270px;
+    display: grid;
+    grid-template-columns: repeat(4, 300px);
+    grid-template-rows:350px 330px ;
+    grid-template-areas: 
+    "card1 card1 card2 card3"
+    "card4 card5 card5 card3";
+    gap:40px;
+}
+
+.child {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+    padding: 40px;
+    box-shadow: 12px 5px 30px 14px hsl(0, 0%, 81%);
+    font-family: "Barlow Semi Condensed"
+}
+
+.card1 {
+    grid-area: card1;
+    background-color: hsl(263, 55%, 52%);
+}
+
+.profile {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap:10px;
+    position: relative;
+}
+
+.prof1 {
+    width: 200px;
+    display: flex;
+    gap:10px;
+    align-items: center;
+}
+
+.text {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.imgs {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: solid 3px hsl(264, 82%, 80%);
+}
+
+.str1 {
+    font-size:16px ;
+    font-weight: 450;
+    color: hsl(214, 17%, 92%);
+}
+
+.str2 {
+    font-size: 14px;
+    font-weight: 400;
+    color: hsl(0, 0%, 81%);
+}
+
+#bg {
+    z-index: 0;
+    height: 120px;
+    position: absolute;
+    z-index: 0;
+    right: 30px;
+    bottom:-42px
+}
+
+#str_1 {
+    font-size: 23px;
+    color:hsl(214, 17%, 92%) ;
+}
+
+#str_2 {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsl(0, 0%, 81%);
+}
+/* ----------------------------------------------------- C A R D 1 ------------------------------------------------------------- */
+
+.card2 {
+    grid-area: card2;
+    background-color:hsl(217, 19%, 35%) ;
+}
+
+#str_3 {
+    font-size: 23px;
+    color:hsl(214, 17%, 92%) ;
+}
+
+#str_4 {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsl(0, 0%, 81%);
+}
+/* ----------------------------------------------------- C A R D 2 ------------------------------------------------------------- */
+
+
+.card3 {
+    grid-area: card3;
+    background-color:white ;
+}
+
+.str3 {
+    font-size:16px ;
+    font-weight: 450;
+    color: hsl(219, 29%, 14%);
+}
+
+.str4 {
+    font-size: 14px;
+    font-weight: 400;
+    color: (217, 19%, 35%);
+}
+
+#str_5 {
+    font-size: 23px;
+    color:hsl(217, 19%, 35%) ;
+}
+
+#str_6 {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsl(224, 10%, 45%);
+}
+
+/* ----------------------------------------------------- C A R D 3 ------------------------------------------------------------- */
+
+.card4 {
+    grid-area: card4;
+    background-color: white;
+}
+
+#str_7 {
+    font-size: 23px;
+    color:hsl(217, 19%, 35%) ;
+}
+
+#str_8 {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsl(224, 10%, 45%);
+}
+/* ----------------------------------------------------- C A R D 4 ------------------------------------------------------------- */
+
+
+.card5 {
+    grid-area: card5;
+    background-color:hsl(219, 29%, 14%) ;
+}
+
+#str_9 {
+    font-size: 23px;
+    color:hsl(214, 17%, 92%) ;
+}
+
+#str_10 {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsl(0, 0%, 81%);
+}
+
+.img1 {
+    border: solid 3px hsl(263, 55%, 52%);
+}
